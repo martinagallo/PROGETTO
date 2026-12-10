@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User photos - Random User Viewer</title>
+  <link type="text/css" rel="stylesheet" href="./style.css">
+  <script type="application/javascript" src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js" defer></script>
+  <script type="application/javascript" src="./script.js" defer></script>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <button id="menu"><span></span></button>
+    <div class="voci">
+      <a href="./index.html">Home</a>
+      <a href="./lista.html">User list</a>
+      <a href="./foto.html" class="attiva">User photos</a>
+      <a href="./statistiche.html">Stats &amp; graphs</a>
+      <a href="./copyright.html">Copyright</a>
+      <button id="tema"></button>
+    </div>
+  </header>
+
+  <div id="contenuto">
+    <h2 class="sezione">User photos</h2>
+    <div id="galleria">
+      <section class="female">
+        <h3>Donne<span id="n-donne"></span></h3>
+        <div class="foto" id="foto-donne"></div>
+      </section>
+      <section class="male">
+        <h3>Uomini<span id="n-uomini"></span></h3>
+        <div class="foto" id="foto-uomini"></div>
+      </section>
+    </div>
+
+
+  </div>
+
+</body>
+</html>

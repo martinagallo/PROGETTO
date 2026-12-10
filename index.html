@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Random User Viewer</title>
+  <link type="text/css" rel="stylesheet" href="./style.css">
+  <script type="application/javascript" src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js" defer></script>
+  <script type="application/javascript" src="./script.js" defer></script>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <button id="menu"><span></span></button>
+    <div class="voci">
+      <a href="./index.html" class="attiva">Home</a>
+      <a href="./lista.html">User list</a>
+      <a href="./foto.html">User photos</a>
+      <a href="./statistiche.html">Stats &amp; graphs</a>
+      <a href="./copyright.html">Copyright</a>
+      <button id="tema"></button>
+    </div>
+  </header>
+
+  <div id="contenuto">
+    <h2 class="titolo">Random User</h2>
+    <div id="ventaglio"></div>
+
+    <section class="card">
+      <p id="etichetta"></p>
+      <h1 id="valore">Caricamento…</h1>
+
+      <div id="icone">
+        <button>
+          <img src="immagini/persona.svg">
+        </button>
+        <button>
+          <img src="immagini/email.svg">
+        </button>
+        <button>
+          <img src="immagini/calendario.svg">
+        </button>
+        <button>
+          <img src="immagini/posizione.svg">
+        </button>
+        <button>
+          <img src="immagini/telefono.svg">
+        </button>
+        <button>
+          <img src="immagini/password.svg">
+        </button>
+      </div>
+
+      <dl id="dettagli"></dl>
+    </section>
+
+    <nav>
+      <button id="primo">⏮ Primo</button>
+      <button id="indietro">◀ Indietro</button>
+      <span id="contatore">0 / 0</span>
+      <button id="avanti">Avanti ▶</button>
+      <button id="ultimo">Ultimo ⏭</button>
+    </nav>
+
+    <section class="filtri">
+      <label for="numero">Persone da caricare: <output id="quante">10</output></label>
+      <input type="range" id="numero" min="1" max="100" value="10">
+
+      <fieldset>
+        <legend>Genere</legend>
+        <label><input type="radio" name="genere" value="male"> Male</label>
+        <label><input type="radio" name="genere" value="female"> Female</label>
+        <label><input type="radio" name="genere" value="" checked> Tutti</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Nazionalità</legend>
+        <label><input type="checkbox" name="nat" value="au"> Australia</label>
+        <label><input type="checkbox" name="nat" value="br"> Brasile</label>
+        <label><input type="checkbox" name="nat" value="ca"> Canada</label>
+        <label><input type="checkbox" name="nat" value="ch"> Svizzera</label>
+        <label><input type="checkbox" name="nat" value="de"> Germania</label>
+        <label><input type="checkbox" name="nat" value="dk"> Danimarca</label>
+        <label><input type="checkbox" name="nat" value="es"> Spagna</label>
+        <label><input type="checkbox" name="nat" value="fi"> Finlandia</label>
+        <label><input type="checkbox" name="nat" value="fr"> Francia</label>
+        <label><input type="checkbox" name="nat" value="gb"> Regno Unito</label>
+        <label><input type="checkbox" name="nat" value="ie"> Irlanda</label>
+        <label><input type="checkbox" name="nat" value="in"> India</label>
+        <label><input type="checkbox" name="nat" value="ir"> Iran</label>
+        <label><input type="checkbox" name="nat" value="mx"> Messico</label>
+        <label><input type="checkbox" name="nat" value="nl"> Paesi Bassi</label>
+        <label><input type="checkbox" name="nat" value="no"> Norvegia</label>
+        <label><input type="checkbox" name="nat" value="nz"> Nuova Zelanda</label>
+        <label><input type="checkbox" name="nat" value="rs"> Serbia</label>
+        <label><input type="checkbox" name="nat" value="tr"> Turchia</label>
+        <label><input type="checkbox" name="nat" value="ua"> Ucraina</label>
+        <label><input type="checkbox" name="nat" value="us"> Stati Uniti</label>
+      </fieldset>
+
+      <button id="carica">Carica persone</button>
+    </section>
+  </div>
+
+</body>
+</html>

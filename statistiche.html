@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stats & graphs - Random User Viewer</title>
+  <link type="text/css" rel="stylesheet" href="./style.css">
+  <script type="application/javascript" src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js" defer></script>
+  <script type="application/javascript" src="./script.js" defer></script>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <button id="menu"><span></span></button>
+    <div class="voci">
+      <a href="./index.html">Home</a>
+      <a href="./lista.html">User list</a>
+      <a href="./foto.html">User photos</a>
+      <a href="./statistiche.html" class="attiva">Stats &amp; graphs</a>
+      <a href="./copyright.html">Copyright</a>
+      <button id="tema"></button>
+    </div>
+  </header>
+
+  <div id="contenuto">
+    <h2 class="sezione">Stats &amp; graphs</h2>
+    <div id="grafici">
+      <div class="numeri">
+        <div class="numero"><span>Persone</span><p id="s-persone"></p><span class="nota" id="s-nazioni"></span></div>
+        <div class="numero"><span>Età media</span><p id="s-eta"></p><span class="nota" id="s-eta-nota"></span></div>
+        <div class="numero"><span>Più giovane</span><p id="s-giovane"></p><span class="nota" id="s-giovane-nome"></span></div>
+        <div class="numero"><span>Più anziano/a</span><p id="s-anziano"></p><span class="nota" id="s-anziano-nome"></span></div>
+      </div>
+
+      <section class="riquadro">
+        <h3>Donne e uomini</h3>
+        <div class="genere">
+          <div class="female" id="barra-donne"></div>
+          <div class="male" id="barra-uomini"></div>
+        </div>
+        <div class="legenda">
+        <div class="female"><i></i><span>Donne</span><span class="n-donne"></span></div>
+        <div class="male"><i></i><span>Uomini</span><span class="n-uomini"></span></div>
+      </div>
+      </section>
+
+      <section class="riquadro">
+        <h3>Fasce d’età</h3>
+        <div class="istogramma" id="istogramma"></div>
+        <div class="legenda">
+        <div class="female"><i></i><span>Donne</span><span class="n-donne"></span></div>
+        <div class="male"><i></i><span>Uomini</span><span class="n-uomini"></span></div>
+      </div>
+      </section>
+
+      <section class="riquadro largo">
+        <h3>Nazionalità</h3>
+        <div id="barre-paesi"></div>
+      </section>
+    </div>
+
+
+
+
+  </div>
+
+</body>
+</html>
